@@ -1,0 +1,20 @@
+/* Diseño propio de La Dionisia (propuesta Full) */
+.h-centro .wrap{min-height:76px}
+.luz{position:relative;height:min(94vh,900px);overflow:hidden;background:#000;display:grid;align-items:end}
+.luz img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:32% 50%;filter:brightness(.13) saturate(.4);transition:filter 1.4s}
+.luz.on img{filter:brightness(1.05);animation:titila 1.3s steps(1)}
+@keyframes titila{0%{filter:brightness(.13)}12%{filter:brightness(.9)}18%{filter:brightness(.2)}30%{filter:brightness(1)}36%{filter:brightness(.35)}48%{filter:brightness(1.05)}}
+.luz::after{content:"";position:absolute;inset:auto 0 0;height:55%;background:linear-gradient(to top,#17160F 6%,rgba(23,22,15,.75) 45%,transparent)}
+.luz .in{position:relative;z-index:2;padding-bottom:clamp(30px,6vw,70px);display:grid;grid-template-columns:1fr auto;gap:30px;align-items:end}
+.luz h1{font-size:clamp(3.4rem,12vw,10.5rem);line-height:.9;letter-spacing:-.03em}.luz .lead{margin:20px 0 26px;color:var(--ink)}
+.cordon{position:absolute;z-index:3;top:0;right:clamp(28px,9vw,150px);width:64px;border:0;background:none;padding:0;cursor:pointer;color:var(--ink);transition:transform .25s}.cordon:active{transform:translateY(24px)}
+.cordon i{display:block;width:2px;height:clamp(150px,26vh,250px);background:var(--accent);margin:auto}.cordon b{display:block;width:20px;height:30px;border-radius:4px 4px 10px 10px;background:var(--accent);margin:auto}.cordon span{display:block;margin-top:10px;font:600 .95rem var(--sans);width:120px;transform:translateX(-28px);background:rgba(23,22,15,.75);border-radius:6px;padding:6px}
+.noche{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,96px)}
+.noche .pe{position:sticky;top:100px;height:calc(100vh - 140px);max-height:720px}.noche .pe img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:50vw 50vw 4px 4px;opacity:0;transition:opacity .8s}.noche .pe img.v{opacity:1}
+.noche article{min-height:82vh;display:grid;align-content:center;gap:16px;opacity:.35;transition:opacity .5s}.noche article.v{opacity:1}.noche time{font:400 clamp(3rem,7vw,6rem)/1 var(--disp);color:var(--accent)}
+.mesa{border:1px solid var(--edge);border-radius:4px;padding:clamp(22px,4vw,56px);background:var(--paper2)}
+.tiempos{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:26px}.tiempos fieldset{display:grid;gap:8px;align-content:start}.tiempos legend{font:400 1.5rem var(--disp)}
+.tiempos button{display:flex;justify-content:space-between;gap:12px;text-align:left;min-height:52px;padding:10px 14px;background:none;border:1px solid var(--edge);border-radius:4px;color:var(--ink);font:500 1rem var(--sans);cursor:pointer}.tiempos button[aria-pressed=true]{background:var(--accent);color:var(--on);border-color:var(--accent)}
+.cuenta{display:flex;flex-wrap:wrap;gap:18px 40px;align-items:center;justify-content:space-between;margin-top:32px;padding-top:26px;border-top:1px dashed var(--edge)}.cuenta output{font:400 2.4rem/1 var(--disp);color:var(--accent)}
+.cat-b{position:relative;background:url(../assets/ej/salon.webp) center/cover;padding:clamp(60px,10vw,140px) 0;isolation:isolate}.cat-b::before{content:"";position:absolute;inset:0;background:rgba(23,22,15,.82);z-index:-1}.cat-b .g{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center}.cat-b .n{font:400 clamp(4rem,11vw,9rem)/1 var(--disp);color:var(--accent)}
+@media(max-width:800px){.luz .in{grid-template-columns:1fr}.noche{grid-template-columns:1fr;gap:0}.noche .pe{top:68px;height:42vh;z-index:1}.noche .pe img{border-radius:0}.noche article{min-height:58vh;align-content:start;padding-top:28px}.tiempos,.cat-b .g{grid-template-columns:1fr}.cordon{right:14px}.cordon i{height:110px}}
