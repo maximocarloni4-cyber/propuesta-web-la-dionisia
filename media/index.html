@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La Dionisia · Zavalla, Santa Fe</title>
+<meta name="description" content="Vení a cenar, pedí para tu casa o contanos qué festejás y te armamos el catering.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#17160F">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&amp;family=Mulish:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/tema.css">
+<link rel="stylesheet" href="../shared/styles.css">
+</head>
+<body>
+<div class="draft">Propuesta de diseño en borrador. No es el sitio oficial de La Dionisia.</div>
+<header class="hdr"><div class="wrap">
+  <a class="logo" href="#inicio">La Dionisia</a>
+  <nav class="nav" id="menu" aria-label="Principal"><a href="#catalogo">Carta</a><a href="#reservar">Reservar</a><a href="#preguntas">Preguntas</a><a href="#visita">Dónde estamos</a></nav>
+  <a class="btn btn-wa btn-s" href="https://wa.me/?text=Hola%20La%20Dionisia!%20Quiero%20hacer%20una%20consulta." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 1.8a8.2 8.2 0 1 1-4.3 15.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 0 1 12 3.800Zm-3.500 4c-.2 0-.5.1-.7.4-.3.3-.9.9-.9 2.100s.9 2.500 1 2.600c.1.200 1.800 2.800 4.400 3.900 2.200.9 2.600.7 3.100.7.500-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.1-1.200l-.5-.3-1.700-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.200-.3.200-.5.1-.3-.1-1.100-.4-2-1.200-.8-.7-1.300-1.500-1.400-1.800-.2-.2 0-.4.1-.5l.4-.5.2-.4v-.4l-.8-1.900c-.2-.5-.4-.5-.6-.5h-.5Z"/></svg>Escribinos</a>
+  <button class="burger" type="button" aria-label="Menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+</div></header>
+<main id="inicio">
+  <section class="hero h-full" style="--pos:35% 50%"><figure class="hero-f"><img src="../assets/foto.webp" alt="Frente de La Dionisia de noche, con las luces encendidas" fetchpriority="high"></figure><div class="wrap"><div class="hero-in"><div class="hero-t"><h1 class="display">La mesa está puesta en López y Planes</h1><p class="lead">Vení a cenar, pedí para tu casa o contanos qué festejás y te armamos el catering.</p><div class="acts"><a class="btn btn-pri" href="#reservar">Reservar una mesa</a><a class="btn btn-ghost" href="#catalogo">Ver carta</a></div></div></div></div></section>
+  <div class="strip"><div class="wrap"><ul><li><b>Salón</b><span>Reservá por WhatsApp o por teléfono.</span></li><li><b>Delivery</b><span>Pedí y te lo llevamos en Zavalla.</span></li><li><b>Catering</b><span>Para cumpleaños, reuniones y eventos.</span></li></ul></div></div>
+
+  <section class="sec" id="catalogo" style="padding-top:clamp(44px,6.5vw,88px)"><div class="wrap">
+    <div class="head rv"><h2>La carta</h2><p>Una muestra de cómo se vería tu carta online. <mark class="tbd">Platos de ejemplo: se carga la carta real con precios</mark></p></div>
+    <div class="filt" role="group" aria-label="Filtrar"><button type="button" class="chip" aria-pressed="true" data-f="">Todo</button><button type="button" class="chip" aria-pressed="false" data-f="Para empezar">Para empezar</button><button type="button" class="chip" aria-pressed="false" data-f="Principales">Principales</button><button type="button" class="chip" aria-pressed="false" data-f="Postres">Postres</button></div><div class="rows">
+      <article class="row" data-cat="Para empezar"><h3>Picada para compartir</h3><p>Fiambres, quesos y pan de la casa.</p><div class="it-a"><span class="pr">$ a cargar</span></div></article>
+      <article class="row" data-cat="Para empezar"><h3>Empanadas</h3><p>Por unidad o por docena.</p><div class="it-a"><span class="pr">$ a cargar</span></div></article>
+      <article class="row" data-cat="Principales"><h3>Milanesa con guarnición</h3><p>Con papas, puré o ensalada.</p><div class="it-a"><span class="pr">$ a cargar</span></div></article>
+      <article class="row" data-cat="Principales"><h3>Pastas del día</h3><p>Consultá la salsa.</p><div class="it-a"><span class="pr">$ a cargar</span></div></article>
+      <article class="row" data-cat="Principales"><h3>Pizza a la piedra</h3><p>Muzzarella, especial o de la casa.</p><div class="it-a"><span class="pr">$ a cargar</span></div></article>
+      <article class="row" data-cat="Postres"><h3>Postre de la casa</h3><p>Preguntanos cuál hay hoy.</p><div class="it-a"><span class="pr">$ a cargar</span></div></article>
+    </div>
+  </div></section>
+  <section class="sec tint" id="reservar"><div class="wrap">
+    <div class="head rv"><h2>Reservá, pedí o cotizá tu evento</h2><p>Elegí qué necesitás. El mensaje se arma solo y lo mandás por WhatsApp.</p></div>
+    <div class="cfg">
+      <form data-msg="Hola La Dionisia!">
+        <fieldset data-k="que" data-n="Quiero" data-t="uno"><legend>Quiero</legend><div class="chips"><button type="button" class="chip" aria-pressed="true">Reservar una mesa</button><button type="button" class="chip" aria-pressed="false">Pedir delivery</button><button type="button" class="chip" aria-pressed="false">Cotizar un catering</button></div></fieldset>
+        <div data-k="dia" data-n="Día" data-t="fecha" data-si="que=Reservar una mesa|Cotizar un catering"><label class="lbl" for="reservar-dia">Día</label><input type="date" id="reservar-dia"></div>
+        <fieldset data-k="hora" data-n="Horario" data-t="uno" data-si="que=Reservar una mesa"><legend>Horario</legend><div class="chips"><button type="button" class="chip" aria-pressed="false">19:00</button><button type="button" class="chip" aria-pressed="false">20:00</button><button type="button" class="chip" aria-pressed="true">21:00</button><button type="button" class="chip" aria-pressed="false">22:00</button></div></fieldset>
+        <fieldset data-k="per" data-n="Personas" data-t="uno" data-si="que=Reservar una mesa"><legend>Personas</legend><div class="chips"><button type="button" class="chip" aria-pressed="true">2</button><button type="button" class="chip" aria-pressed="false">3</button><button type="button" class="chip" aria-pressed="false">4</button><button type="button" class="chip" aria-pressed="false">5</button><button type="button" class="chip" aria-pressed="false">6</button><button type="button" class="chip" aria-pressed="false">Más de 6</button></div></fieldset>
+        <div data-k="inv" data-n="Invitados" data-t="rango" data-si="que=Cotizar un catering"><div class="rng"><label class="lbl" for="reservar-inv">Invitados</label><output for="reservar-inv">40 personas</output></div><input type="range" id="reservar-inv" min="10" max="150" value="40" step="1" data-u="personas"></div>
+        <fieldset data-k="ev" data-n="Evento" data-t="uno" data-si="que=Cotizar un catering"><legend>Evento</legend><div class="chips"><button type="button" class="chip" aria-pressed="true">Cumpleaños</button><button type="button" class="chip" aria-pressed="false">Reunión familiar</button><button type="button" class="chip" aria-pressed="false">Empresa</button><button type="button" class="chip" aria-pressed="false">Otro</button></div></fieldset>
+        <div data-k="ped" data-n="Pedido" data-t="texto" data-si="que=Pedir delivery"><label class="lbl" for="reservar-ped">Pedido</label><input type="text" id="reservar-ped" placeholder="Ej: 2 milanesas con papas"></div>
+        <div data-k="dir" data-n="Dirección de entrega" data-t="texto" data-si="que=Pedir delivery"><label class="lbl" for="reservar-dir">Dirección de entrega</label><input type="text" id="reservar-dir" placeholder="Calle y número"></div>
+        <div data-k="nom" data-n="Nombre" data-t="texto"><label class="lbl" for="reservar-nom">Nombre</label><input type="text" id="reservar-nom" placeholder="A nombre de quién" autocomplete="name"></div>
+      </form>
+      <div class="side"><span class="lbl" style="margin:0">Tu mensaje</span><div class="msg"></div><a class="btn btn-wa enviar" href="https://wa.me/?text=Hola%20La%20Dionisia!%20Quiero%20hacer%20una%20consulta." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 1.8a8.2 8.2 0 1 1-4.3 15.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 0 1 12 3.800Zm-3.500 4c-.2 0-.5.1-.7.4-.3.3-.9.9-.9 2.100s.9 2.500 1 2.600c.1.200 1.800 2.800 4.400 3.900 2.200.9 2.600.7 3.100.7.500-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.1-1.200l-.5-.3-1.700-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.200-.3.200-.5.1-.3-.1-1.100-.4-2-1.200-.8-.7-1.300-1.500-1.400-1.800-.2-.2 0-.4.1-.5l.4-.5.2-.4v-.4l-.8-1.900c-.2-.5-.4-.5-.6-.5h-.5Z"/></svg>Enviar por WhatsApp</a><small>Se abre WhatsApp con el mensaje escrito. No se envía hasta que toques enviar.</small></div>
+    </div>
+  </div></section>
+  <section class="sec"><div class="wrap">
+    <div class="head rv"><h2>Salón, delivery o catering</h2><p>Para elegir rápido según lo que necesitás.</p></div>
+    <div class="tbl rv" tabindex="0" role="region" aria-label="Salón, delivery o catering"><table><thead><tr><td></td><th scope="col">Ideal para</th><th scope="col">Cómo se pide</th></tr></thead><tbody><tr><th scope="row">Salón</th><td>Cenar afuera, de a dos o en grupo</td><td>Reserva por WhatsApp</td></tr><tr><th scope="row">Delivery</th><td>Comer en casa</td><td>Pedido por WhatsApp con tu dirección</td></tr><tr><th scope="row">Catering</th><td>Cumpleaños, reuniones y empresas</td><td>Fecha e invitados, y te pasamos presupuesto</td></tr></tbody></table></div>
+  </div></section>
+
+  <section class="sec" id="como"><div class="wrap">
+    <div class="head rv"><h2>Cómo reservás</h2></div>
+    <ol class="steps rv"><li><h3>Elegís día y hora</h3><p>Y cuántos van a ser.</p></li><li><h3>Mandás el mensaje</h3><p>Sale escrito, solo tocás enviar.</p></li><li><h3>Te confirmamos</h3><p>Te respondemos con la mesa reservada.</p></li></ol>
+  </div></section>
+
+  <section class="sec" id="preguntas"><div class="wrap" style="max-width:860px">
+    <div class="head rv"><h2>Preguntas frecuentes</h2></div>
+    <details><summary>¿Hacen delivery?</summary><p>Sí. Pasanos tu pedido y la dirección por WhatsApp.</p></details>
+    <details><summary>¿Hacen catering para eventos?</summary><p>Sí. Contanos la fecha y la cantidad de invitados y te armamos una propuesta.</p></details>
+    <details><summary>¿El salón es accesible?</summary><p>Sí: entrada, salón y estacionamiento son accesibles para sillas de ruedas, según la ficha de Google.</p></details>
+  </div></section>
+
+  <section class="sec info"><div class="wrap" style="max-width:860px">
+    <div class="head rv"><h2>Lo que conviene saber</h2></div>
+    <dl><dt>Reservas</dt><dd>Por WhatsApp o al 0341 497-0092.</dd><dt>Zona de delivery</dt><dd><mark class="tbd">Zona y costo a confirmar</mark></dd><dt>Medios de pago</dt><dd><mark class="tbd">A confirmar</mark></dd></dl>
+  </div></section>
+
+  <section class="sec" id="visita"><div class="wrap"><div class="visit">
+    <div class="in"><h2>Dónde estamos</h2>
+      <address>López y Planes, <mark class="tbd">altura a confirmar</mark><br>Zavalla, Santa Fe<br><a href="tel:03414970092">0341 497-0092</a></address>
+      <p>Miércoles: 18 a 23 h.<br><mark class="tbd">Resto de la semana a confirmar</mark></p>
+      <div class="acts"><a class="btn btn-ghost btn-s" href="https://www.google.com/maps/search/?api=1&query=La%20Dionisia%20Zavalla%2C%20Santa%20Fe" target="_blank" rel="noopener">Cómo llegar</a><a class="btn btn-ghost btn-s" href="http://www.facebook.com.ar/LADIONISIA.ZAVALLA" target="_blank" rel="noopener">Facebook</a></div>
+    </div>
+    <iframe title="Mapa de La Dionisia" src="https://www.google.com/maps?q=La%20Dionisia%2C%20L%C3%B3pez%20y%20Planes%2C%20Zavalla%2C%20Santa%20Fe&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div></div></section>
+</main>
+<footer class="ftr"><div class="wrap"><div>La Dionisia<br>López y Planes, Zavalla, Santa Fe</div><div>4,5 estrellas en Google, diciembre de 2026<br>Demostración con contenido de ejemplo</div></div></footer>
+<a class="fab" href="https://wa.me/?text=Hola%20La%20Dionisia!%20Quiero%20hacer%20una%20consulta." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 1.8a8.2 8.2 0 1 1-4.3 15.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 0 1 12 3.800Zm-3.500 4c-.2 0-.5.1-.7.4-.3.3-.9.9-.9 2.100s.9 2.500 1 2.600c.1.200 1.800 2.800 4.400 3.900 2.200.9 2.600.7 3.100.7.500-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.1-1.200l-.5-.3-1.700-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.200-.3.200-.5.1-.3-.1-1.100-.4-2-1.200-.8-.7-1.300-1.500-1.400-1.800-.2-.2 0-.4.1-.5l.4-.5.2-.4v-.4l-.8-1.900c-.2-.5-.4-.5-.6-.5h-.5Z"/></svg><span>Escribinos</span></a>
+<script>window.COMERCIO={"wa":""}</script>
+<script src="../shared/app.js"></script>
+</body>
+</html>

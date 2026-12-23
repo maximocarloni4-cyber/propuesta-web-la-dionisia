@@ -1,0 +1,9 @@
+/* La Dionisia: colores y letras. Cambiá acá y cambia toda la web */
+:root{
+  --paper:#17160F; --paper2:#24221A; --field:#24221A;
+  --ink:#F3EBDC; --soft:#D3C9B6; --muted:#AFA58F;
+  --line:#3A372B; --edge:#847B66;
+  --accent:#E0AC62; --accent2:#EDBE7B; --on:#1B150A; --accent-t:#E0AC62;
+  --disp:'Gloock',Georgia,serif; --sans:'Mulish',system-ui,sans-serif;
+  --dw:400; --ds:1; --ds3:1; --ls:-.01em; --r:4px; --rb:999px; --scheme:dark;
+}
