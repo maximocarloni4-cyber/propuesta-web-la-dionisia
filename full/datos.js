@@ -6,6 +6,28 @@ window.NEG={
  "tel": "03414970092",
  "pre": "plato-",
  "unico": 0,
+ "mano": {
+  "act": [
+   [
+    "#rw",
+    "#di"
+   ],
+   [
+    "#ew",
+    "#eo",
+    " invitados"
+   ],
+   [
+    ".solo [data-sumar]",
+    ".pz"
+   ]
+  ],
+  "ped": [
+   ".dl",
+   ".cuenta",
+   "Ver la cuenta"
+  ]
+ },
  "sumado": "va en tu pedido",
  "items": [
   {
